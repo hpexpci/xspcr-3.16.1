@@ -1,0 +1,153 @@
+{
+    "certified": false,
+    "deleted": false,
+    "docker_image_digest": "sha256:196c6236ddca5db67d04772897643dac5ab8ed909aa1ed683cd4490293f82c85",
+    "docker_image_id": "sha256:091a2cdfc3f2b838c3dd54beaf83bdeac14316671da5d93783b5e1b46e995d49",
+    "image_id": "sha256:196c6236ddca5db67d04772897643dac5ab8ed909aa1ed683cd4490293f82c85",
+    "parsed_data": {
+        "architecture": "amd64",
+        "created": "2025-08-30 05:05:09.190780272 +0000 UTC",
+        "image_id": "sha256:196c6236ddca5db67d04772897643dac5ab8ed909aa1ed683cd4490293f82c85",
+        "labels": [
+            {
+                "name": "com.redhat.license_terms",
+                "value": "https://www.redhat.com/en/about/red-hat-end-user-license-agreements#UBI"
+            },
+            {
+                "name": "io.openshift.tags",
+                "value": "minimal rhel8"
+            },
+            {
+                "name": "url",
+                "value": "https://catalog.redhat.com/en/search?searchType=containers"
+            },
+            {
+                "name": "com.redhat.component",
+                "value": "ubi8-minimal-container"
+            },
+            {
+                "name": "io.k8s.display-name",
+                "value": "Red Hat Universal Base Image 8 Minimal"
+            },
+            {
+                "name": "version",
+                "value": "v1.16.1"
+            },
+            {
+                "name": "distribution-scope",
+                "value": "public"
+            },
+            {
+                "name": "io.buildah.version",
+                "value": "1.37.6"
+            },
+            {
+                "name": "io.k8s.description",
+                "value": "The Universal Base Image Minimal is a stripped down image that uses microdnf as a package manager. This base image is freely redistributable, but Red Hat only supports Red Hat technologies through subscriptions for Red Hat products. This image is maintained by Red Hat and updated regularly."
+            },
+            {
+                "name": "release",
+                "value": "1"
+            },
+            {
+                "name": "summary",
+                "value": "Operator for XSPC"
+            },
+            {
+                "name": "vcs-ref",
+                "value": "a9e421ddea64c2477931d80ddedd2bdeaaf0ebb1"
+            },
+            {
+                "name": "vcs-type",
+                "value": "git"
+            },
+            {
+                "name": "vendor",
+                "value": "HPE"
+            },
+            {
+                "name": "architecture",
+                "value": "x86_64"
+            },
+            {
+                "name": "build-date",
+                "value": "2025-08-26T08:03:17"
+            },
+            {
+                "name": "description",
+                "value": "Operator for XSPC"
+            },
+            {
+                "name": "io.openshift.expose-services",
+                "value": ""
+            },
+            {
+                "name": "maintainer",
+                "value": "HPE"
+            },
+            {
+                "name": "name",
+                "value": "HPE XP Storage Plug-in for Containers Operator"
+            }
+        ],
+        "layers": [
+            "sha256:a318ad6eeafd4f939586b6d0ca41adb994bcd581c9e548681ee3fc6071b1ba1b",
+            "sha256:36dabcb708955bb96e7deb032144ba91ebeb1e131664462c8c1df2312f268140",
+            "sha256:1a102f00efdb062c70370d0d95a9f43ce76d5c55a89c3e238c3f0068c2567945",
+            "sha256:046c8a42215b21ee771e194f6fecf512d4e7f12098905d4561e0fa8cb98900fe",
+            "sha256:9c9d6fde35b3d8617c7d27511b1f67e7c49bfd2a44b7e8ee1e60b1c44a9525cc",
+            "sha256:5849f09518d23f096c9de91fc5044609484dd433c918a57f52faa1815879b6ff",
+            "sha256:d08248d3b46ea23be868b5d7e946370bf5e842dbe7def35fb79a26fd72871604"
+        ],
+        "os": "linux",
+        "size": 1567,
+        "uncompressed_layer_sizes": [
+            {
+                "layer_id": "sha256:1d74666fa6914998518f3349f54975fd665f935eea21524712a26082ddc91ef7",
+                "size_bytes": 98071040
+            },
+            {
+                "layer_id": "sha256:4867cf587740f9185e966fd5aefac6354f36104a541709da774ab000282a551a",
+                "size_bytes": 2029568
+            },
+            {
+                "layer_id": "sha256:14cad0d31d7e392128870da1e4821e724c523410fa0b17b0c66cb74e57053553",
+                "size_bytes": 68873216
+            },
+            {
+                "layer_id": "sha256:552d19f9d064e4f05798811d2e0cedb37765bdd7de32f5abe130bc8dda0ebd4a",
+                "size_bytes": 68873728
+            },
+            {
+                "layer_id": "sha256:54567312d9f949afe9bee374336382b24aeb0d564d3623de1cbca3a7b40debab",
+                "size_bytes": 50176
+            },
+            {
+                "layer_id": "sha256:54cff71b38bf71f265318e66e299ec823826b52c1788bd0d33cc3607566138e7",
+                "size_bytes": 3584
+            },
+            {
+                "layer_id": "sha256:090ccdca33c89887b8f7b4ef26c8cf82363a6707aa45f4870789ad885e8a295a",
+                "size_bytes": 370176
+            }
+        ]
+    },
+    "architecture": "amd64",
+    "raw_config": "{\"created\":\"2025-08-30T05:05:09.190780272Z\",\"architecture\":\"amd64\",\"os\":\"linux\",\"config\":{\"User\":\"1001\",\"Env\":[\"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\",\"container=oci\",\"USER_UID=1001\",\"USER_NAME=operator\"],\"Entrypoint\":[\"/manager\"],\"WorkingDir\":\"/\",\"Labels\":{\"architecture\":\"x86_64\",\"build-date\":\"2025-08-26T08:03:17\",\"com.redhat.component\":\"ubi8-minimal-container\",\"com.redhat.license_terms\":\"https://www.redhat.com/en/about/red-hat-end-user-license-agreements#UBI\",\"description\":\"Operator for XSPC\",\"distribution-scope\":\"public\",\"io.buildah.version\":\"1.37.6\",\"io.k8s.description\":\"The Universal Base Image Minimal is a stripped down image that uses microdnf as a package manager. This base image is freely redistributable, but Red Hat only supports Red Hat technologies through subscriptions for Red Hat products. This image is maintained by Red Hat and updated regularly.\",\"io.k8s.display-name\":\"Red Hat Universal Base Image 8 Minimal\",\"io.openshift.expose-services\":\"\",\"io.openshift.tags\":\"minimal rhel8\",\"maintainer\":\"HPE\",\"name\":\"HPE XP Storage Plug-in for Containers Operator\",\"release\":\"1\",\"summary\":\"Operator for XSPC\",\"url\":\"https://catalog.redhat.com/en/search?searchType=containers\",\"vcs-ref\":\"a9e421ddea64c2477931d80ddedd2bdeaaf0ebb1\",\"vcs-type\":\"git\",\"vendor\":\"HPE\",\"version\":\"v1.16.1\"}},\"rootfs\":{\"type\":\"layers\",\"diff_ids\":[\"sha256:1d74666fa6914998518f3349f54975fd665f935eea21524712a26082ddc91ef7\",\"sha256:4867cf587740f9185e966fd5aefac6354f36104a541709da774ab000282a551a\",\"sha256:14cad0d31d7e392128870da1e4821e724c523410fa0b17b0c66cb74e57053553\",\"sha256:552d19f9d064e4f05798811d2e0cedb37765bdd7de32f5abe130bc8dda0ebd4a\",\"sha256:54567312d9f949afe9bee374336382b24aeb0d564d3623de1cbca3a7b40debab\",\"sha256:54cff71b38bf71f265318e66e299ec823826b52c1788bd0d33cc3607566138e7\",\"sha256:090ccdca33c89887b8f7b4ef26c8cf82363a6707aa45f4870789ad885e8a295a\"]},\"history\":[{\"created\":\"2025-08-26T08:03:34.319823825Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL maintainer=\\\"Red Hat, Inc.\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:34.372116878Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL vendor=\\\"Red Hat, Inc.\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:34.508156809Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL url=\\\"https://catalog.redhat.com/en/search?searchType=containers\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:34.853498045Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL com.redhat.component=\\\"ubi8-minimal-container\\\"       name=\\\"ubi8-minimal\\\"       version=\\\"8.10\\\"       distribution-scope=\\\"public\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:35.020498353Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL com.redhat.license_terms=\\\"https://www.redhat.com/en/about/red-hat-end-user-license-agreements#UBI\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:35.264409155Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL summary=\\\"Provides the latest release of the minimal Red Hat Universal Base Image 8.\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:35.479869182Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL description=\\\"The Universal Base Image Minimal is a stripped down image that uses microdnf as a package manager. This base image is freely redistributable, but Red Hat only supports Red Hat technologies through subscriptions for Red Hat products. This image is maintained by Red Hat and updated regularly.\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:35.728928261Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL io.k8s.description=\\\"The Universal Base Image Minimal is a stripped down image that uses microdnf as a package manager. This base image is freely redistributable, but Red Hat only supports Red Hat technologies through subscriptions for Red Hat products. This image is maintained by Red Hat and updated regularly.\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:36.018645047Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL io.k8s.display-name=\\\"Red Hat Universal Base Image 8 Minimal\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:36.293285433Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL io.openshift.expose-services=\\\"\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:36.604058131Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL io.openshift.tags=\\\"minimal rhel8\\\"\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:36.960135426Z\",\"created_by\":\"/bin/sh -c #(nop) ENV container oci\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:37.707630066Z\",\"created_by\":\"/bin/sh -c #(nop) COPY dir:573d92f57fff8b8caa57b2bfc09f40b13476ace3f547561d8dbe754086b40694 in / \",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:37.921031409Z\",\"created_by\":\"/bin/sh -c #(nop) COPY file:afdf9d7142d806831a8f0b36122a4294ffe97fb9463ad8299eef9d7acd444874 in /etc/yum.repos.d/. \",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:37.953729385Z\",\"created_by\":\"/bin/sh -c #(nop) CMD [\\\"/bin/bash\\\"]\",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:38.119146956Z\",\"created_by\":\"/bin/sh -c #(nop) COPY file:4fc2b85d4b7e8ce5ef1064a117c7b15bf152228d41e9d1f60b4cd3533a999046 in /usr/share/buildinfo/content-sets.json \",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:38.360222791Z\",\"created_by\":\"/bin/sh -c #(nop) COPY file:4fc2b85d4b7e8ce5ef1064a117c7b15bf152228d41e9d1f60b4cd3533a999046 in /root/buildinfo/content_manifests/content-sets.json \",\"empty_layer\":true},{\"created\":\"2025-08-26T08:03:38.727263109Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL \\\"build-date\\\"=\\\"2025-08-26T08:03:17\\\" \\\"architecture\\\"=\\\"x86_64\\\" \\\"vcs-type\\\"=\\\"git\\\" \\\"vcs-ref\\\"=\\\"a9e421ddea64c2477931d80ddedd2bdeaaf0ebb1\\\" \\\"release\\\"=\\\"1756195339\\\"\"},{\"created\":\"2025-08-30T05:04:58.452456993Z\",\"created_by\":\"/bin/sh -c #(nop) LABEL name=\\\"HPE XP Storage Plug-in for Containers Operator\\\"       vendor=\\\"HPE\\\"       version=\\\"v1.16.1\\\"       release=\\\"1\\\"       summary=\\\"Operator for XSPC\\\"       description=\\\"Operator for XSPC\\\"       maintainer=\\\"HPE\\\"\",\"comment\":\"FROM registry.access.redhat.com/ubi8/ubi-minimal:latest\",\"empty_layer\":true},{\"created\":\"2025-08-30T05:05:03.001082048Z\",\"created_by\":\"/bin/sh -c microdnf update -y \\u0026\\u0026 microdnf clean all\",\"comment\":\"FROM ce08877627c7\"},{\"created\":\"2025-08-30T05:05:03.112984637Z\",\"created_by\":\"/bin/sh -c #(nop) WORKDIR /\",\"comment\":\"FROM 9305a175b19f\",\"empty_layer\":true},{\"created\":\"2025-08-30T05:05:04.193165217Z\",\"created_by\":\"/bin/sh -c #(nop) COPY file:2b159f299b2ea693d3b25d2d5d351d78bcbadbf21046447be0386a4697c9c3eb in . \",\"comment\":\"FROM 39ae1cc090b1\"},{\"created\":\"2025-08-30T05:05:06.000952212Z\",\"created_by\":\"/bin/sh -c chmod +x manager\",\"comment\":\"FROM 8ce3654b11c4\"},{\"created\":\"2025-08-30T05:05:07.000217027Z\",\"created_by\":\"/bin/sh -c #(nop) COPY multi:9309ce4657cc5f9f332c29e5b881f3d7e690658fa7a5ec26d668f8e6e6b69a7e in ./ \",\"comment\":\"FROM 63c882941dbc\"},{\"created\":\"2025-08-30T05:05:08.00112939Z\",\"created_by\":\"/bin/sh -c #(nop) COPY file:45d6628ede3f37a8e0d270ff2ef4cd512adef5f5f20c1cec327aa1d249d2389f in ./ \",\"comment\":\"FROM bb6caf14a82e\"},{\"created\":\"2025-08-30T05:05:09.000910592Z\",\"created_by\":\"/bin/sh -c #(nop) COPY dir:c773df057495f317d3c70b1289a0d2651f8c2981e325e7db7cb9c943c88e86de in /licenses \",\"comment\":\"FROM 110720c2a3b9\"},{\"created\":\"2025-08-30T05:05:09.097497681Z\",\"created_by\":\"/bin/sh -c #(nop) ENTRYPOINT [\\\"/manager\\\"]\",\"comment\":\"FROM 786eb85f3094\",\"empty_layer\":true},{\"created\":\"2025-08-30T05:05:09.143242732Z\",\"created_by\":\"/bin/sh -c #(nop) ENV USER_UID=1001     USER_NAME=operator\",\"comment\":\"FROM 009c4ba95d79\",\"empty_layer\":true},{\"created\":\"2025-08-30T05:05:09.191308174Z\",\"created_by\":\"/bin/sh -c #(nop) USER ${USER_UID}\",\"comment\":\"FROM 5e4b7f8966de\",\"empty_layer\":true}]}",
+    "repositories": [
+        {
+            "published": false,
+            "push_date": "2025-08-30T05:38:06Z",
+            "registry": "quay.io",
+            "repository": "redhat-isv-containers/600f65b88724cd36ba19ecf2",
+            "tags": [
+                {
+                    "added_date": "2025-08-30T05:38:06Z",
+                    "name": "1.16.1"
+                }
+            ]
+        }
+    ],
+    "sum_layer_size_bytes": 238271488,
+    "uncompressed_top_layer_id": "sha256:1d74666fa6914998518f3349f54975fd665f935eea21524712a26082ddc91ef7"
+}

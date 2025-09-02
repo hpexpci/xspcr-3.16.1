@@ -1,0 +1,5 @@
+[Version]
+XSPC:    v3.16.1
+xspcc:   3.16.1
+Git SHA: a02701c55e208c313a01ab263859092271113c65
+Golang:  1.23.1

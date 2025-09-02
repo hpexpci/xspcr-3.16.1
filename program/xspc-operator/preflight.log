@@ -1,0 +1,21 @@
+time="2025-08-29T22:37:38-07:00" level=info msg="certification library version" version="1.14.1 <commit: 436b6cd740f4144eba59ad1378be00383c7b0269>"
+time="2025-08-29T22:37:39-07:00" level=info msg="running checks for quay.io/redhat-isv-containers/600f65b88724cd36ba19ecf2:1.16.1 for platform amd64"
+time="2025-08-29T22:37:40-07:00" level=info msg="target image" image="quay.io/redhat-isv-containers/600f65b88724cd36ba19ecf2:1.16.1"
+time="2025-08-29T22:38:06-07:00" level=info msg="check completed" check=HasLicense result=PASSED
+time="2025-08-29T22:38:06-07:00" level=info msg="check completed" check=HasUniqueTag result=PASSED
+time="2025-08-29T22:38:06-07:00" level=info msg="check completed" check=LayerCountAcceptable result=PASSED
+time="2025-08-29T22:38:06-07:00" level=info msg="check completed" check=HasNoProhibitedPackages result=PASSED
+time="2025-08-29T22:38:06-07:00" level=info msg="check completed" check=HasRequiredLabel result=PASSED
+time="2025-08-29T22:38:06-07:00" level=info msg="check completed" check=HasNoProhibitedLabels result=PASSED
+time="2025-08-29T22:38:11-07:00" level=info msg="check completed" check=HasModifiedFiles result=PASSED
+time="2025-08-29T22:38:13-07:00" level=info msg="check completed" check=BasedOnUbi result=PASSED
+time="2025-08-29T22:38:13-07:00" level=info msg="check completed" check=HasProhibitedContainerName result=PASSED
+time="2025-08-29T22:38:13-07:00" level=info msg="This image's tag 1.16.1 will be paired with digest sha256:196c6236ddca5db67d04772897643dac5ab8ed909aa1ed683cd4490293f82c85 once this image has been published in accordance with Red Hat Certification policy. You may then add or remove any supplemental tags through your Red Hat Connect portal as you see fit."
+time="2025-08-29T22:38:13-07:00" level=info msg="preparing results that will be submitted to Red Hat"
+time="2025-08-29T22:38:18-07:00" level=info msg="Test results have been submitted to Red Hat."
+time="2025-08-29T22:38:18-07:00" level=info msg="These results will be reviewed by Red Hat for final certification."
+time="2025-08-29T22:38:18-07:00" level=info msg="The container's image id is: 68b289eb0a9711646b6768ad."
+time="2025-08-29T22:38:18-07:00" level=info msg="Please check https://connect.redhat.com/component/view/600f65b88724cd36ba19ecf2/certification/test-results/68b28e46dad02bb7472ba818 to view test results."
+time="2025-08-29T22:38:18-07:00" level=info msg="Please check https://connect.redhat.com/component/view/600f65b88724cd36ba19ecf2/security/vulnerabilities/68b289eb0a9711646b6768ad to view security vulnerabilities."
+time="2025-08-29T22:38:18-07:00" level=info msg="Please check https://connect.redhat.com/component/view/600f65b88724cd36ba19ecf2/images to monitor the progress."
+time="2025-08-29T22:38:18-07:00" level=info msg="Preflight result: PASSED"
